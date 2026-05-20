@@ -155,27 +155,29 @@
 \graphicspath{{figures/}}   % 定义所有的图像文件在 figures 子目录下
 
 \newcommand{\figuremacro}[5]{ %图片插入宏
-  \begin{figure}[#1] %第一个参数是浮动体样式设置
-    \centering
-    \includegraphics[width=#4\textwidth]{#2}   %第2个参数是图片文件路径，第4个参数是图片占文本宽度的比例
-    \caption{#3} %第三个参数是图片标题
-    \label{#5} %第五个参数是图片标签
-  \end{figure}
+    \vspace{0.3cm}      %微调图片位置
+    \begin{figure}[#1] %第一个参数是浮动体样式设置 
+        \centering
+        \includegraphics[width=#4\textwidth]{#2}   %第2个参数是图片文件路径，第4个参数是图片占文本宽度的比例
+        \caption{#3} %第三个参数是图片标题
+        \label{#5} %第五个参数是图片标签
+    \end{figure}
+    \vspace{-0.2cm} %微调图片位置
 }
 
 \newcommand{\tablemacro}[6]{ %表格插入宏
     \begin{table}[#1] %第一个参数是浮动体样式设置
-    \centering
-    \caption{#2}\zihao{5} %第二个参数是表格标题
-    \begin{tabular}{#3}
-        \toprule
-        #4 %第三个参数是表格列标题，需要手动使用\songtibf加粗
-        \midrule
-        #5 %第四个参数是表格内容
-        \bottomrule
-    \end{tabular}
-    \label{#6} %第五个参数是表格标签
-\end{table}
+        \centering
+        \caption{#2}\zihao{5} %第二个参数是表格标题
+        \begin{tabular}{#3}
+            \toprule
+            #4 %第三个参数是表格列标题，需要手动使用\songtibf加粗
+            \midrule
+            #5 %第四个参数是表格内容
+            \bottomrule
+        \end{tabular}
+        \label{#6} %第五个参数是表格标签
+    \end{table}
 }
 
 % \newcommand{\tablemacrofw}[6]{ %页面全宽表格插入宏
