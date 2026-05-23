@@ -74,6 +74,11 @@
     \clearpage
     \pagestyle{plain}   % 使用页眉页脚样式 plain 
     \pagenumbering{arabic}  % 使用阿拉伯数字页码（会重置页码）
+
+    \setlength{\abovedisplayskip}{20bp} % 设置公式前的间距为 20bp
+    \setlength{\belowdisplayskip}{20bp} % 设置公式后的间距为 20bp
+    \setlength{\abovedisplayshortskip}{20bp} % 设置公式前的短间距为 20bp
+    \setlength{\belowdisplayshortskip}{20bp} % 设置公式后的短间距为 20bp
 } 
 
 \ctexset{   %各级标题格式设置
@@ -151,8 +156,8 @@
 \renewcommand{\thetable}{\arabic{chapter}-\arabic{table}}         % 使表编号为 7-1 的格式
 \renewcommand{\theequation}{\arabic{chapter}-\arabic{equation}}   % 使公式编号为 7-1 的格式
 
-\captionsetup[table]{labelsep=quad} %表注修改为全角空格
-\captionsetup[figure]{labelsep=quad} %图注修改为全角空格
+\captionsetup[table]{labelsep=quad, justification=centering, singlelinecheck=false} %表注修改为全角空格，多行居中对齐
+\captionsetup[figure]{labelsep=quad, justification=centering, singlelinecheck=false} %图注修改为全角空格，多行居中对齐
 
 \graphicspath{{figures/}}   % 定义所有的图像文件在 figures 子目录下
 
