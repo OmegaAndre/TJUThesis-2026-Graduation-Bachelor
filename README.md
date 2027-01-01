@@ -1,4 +1,4 @@
-# 天津大学2026届本科生毕业论文Latex模板
+# 天津大学2027届本科生毕业论文Latex模板
 
 [![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](https://www.gnu.org/licenses/gpl-3.0)
 [![参考项目1](https://img.shields.io/badge/Reference-hyzhangtjnk/TJU--2024--Graduation--Thesis-green)](https://github.com/hyzhangtjnk/TJU-2024-Graduation-Thesis-latex)
